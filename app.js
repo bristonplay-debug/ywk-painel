@@ -94,7 +94,7 @@
   // ============================================================ login
   function renderLogin() {
     $("#app").innerHTML =
-      '<form class="login"><img src="logo.png" alt=""><h1>' + esc(C.brand) + ' Servidor</h1><p>Painel de clientes e revendas</p>' +
+      '<form class="login"><img src="ywk-logo.png" alt=""><h1>' + esc(C.brand) + ' Servidor</h1><p>Painel de clientes e revendas</p>' +
       '<label>E-mail</label><input name="email" type="email" autocomplete="username" required>' +
       '<label>Senha</label><input name="password" type="password" autocomplete="current-password" required>' +
       '<div style="margin-top:16px"><button class="btn p" style="width:100%">Entrar</button></div></form>';
